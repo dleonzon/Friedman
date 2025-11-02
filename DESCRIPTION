@@ -1,0 +1,12 @@
+Package: dimitree
+Title: dimitree package
+Version: 0.0.0.9000
+Authors@R: Dimitri Leonzon
+Description: Package that imports ggplot2, dplyr for efficiency
+Imports:
+    ggplot2,
+    dplyr
+License: CC0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
